@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home Office Design Pack</title>
+<meta name="description" content="Five coordinated design looks for a home office, with a measured plan and works list for the contractor.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Home Office Design Pack">
+<meta property="og:description" content="Five coordinated looks, a measured plan and the works list.">
+<meta property="og:image" content="https://mtoko.github.io/home-office-design/img/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mtoko.github.io/home-office-design/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f1f2f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238fa08c'/%3E%3Cpath d='M8 22h16M10 22V12h12v10' stroke='%23fff' stroke-width='2.4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a designer's presentation pack. Look selector up top, the chosen look as a photo plate with its schedule, then the drawing and the works list for the contractor. The page accent takes the chosen look's main paint. */
+:root{
+  --paper:#f1f2f0; --sheet:#ffffff; --ink:#1a2120; --muted:#5b6664; --line:#d7dbd8; --fill:#e9ecea;
+  --look:#8fa08c; --look-ink:#1a2120; --mark:#b3412f;
+  --f-display:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --f-body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#121615; --sheet:#1a201f; --ink:#e7ebe9; --muted:#9ea9a6; --line:#2e3634; --fill:#1f2625; --mark:#ec8673; color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121615; --sheet:#1a201f; --ink:#e7ebe9; --muted:#9ea9a6; --line:#2e3634; --fill:#1f2625; --mark:#ec8673; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55}
+.band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.inner{max-width:1200px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.005em}
+.eyebrow{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+p{margin:0}
+a{color:inherit}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* hero */
+.hero{padding-block:40px 28px;display:grid;gap:22px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1}
+.hero h1 em{font-style:italic;color:var(--muted)}
+.lede{max-width:64ch;color:var(--muted);font-size:1.05rem}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--f-mono);font-size:.8rem}
+.facts span b{font-weight:500}
+.picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.picker{grid-template-columns:repeat(5,minmax(150px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.picker>*{scroll-snap-align:start}}
+.pick{display:grid;gap:8px;text-align:left;background:none;border:0;padding:0;cursor:pointer;min-width:0}
+.pick .ph{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:3/4;background:var(--fill);max-width:100%}
+.pick img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+@media (prefers-reduced-motion:no-preference){.pick:hover img{transform:scale(1.03)}}
+.pick .nm{display:flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem}
+.pick .chip{width:14px;height:14px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.18)}
+.pick small{color:var(--muted);font-size:.8rem;line-height:1.35}
+.pick[aria-pressed="true"] .ph{outline:3px solid var(--ink);outline-offset:3px}
+
+/* look */
+.look{padding-block:36px 48px;border-top:1px solid var(--line);display:grid;gap:26px}
+.look-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end}
+.look-head h2{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.05}
+.look-head p{color:var(--muted);max-width:60ch;margin-top:6px}
+.by{font-family:var(--f-mono);font-size:.74rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;white-space:nowrap}
+@media (max-width:640px){.look-head{grid-template-columns:1fr}.by{justify-self:start}}
+.plate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.plate{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shot{margin:0;position:relative;border-radius:4px;overflow:hidden;background:var(--fill);min-width:0;aspect-ratio:3/4;max-width:100%}
+.shot button{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot figcaption{position:absolute;left:8px;bottom:8px;background:rgba(15,18,17,.72);color:#f1f3f2;font-size:.74rem;padding:.2rem .55rem;border-radius:3px;pointer-events:none}
+.sched{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media (max-width:900px){.sched{grid-template-columns:1fr}}
+.sched section{min-width:0}
+.sched h3{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.paint{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.paint:first-of-type{border-top:1px solid var(--line)}
+.sw{width:44px;height:44px;border-radius:3px;border:1px solid rgba(0,0,0,.12)}
+.paint b{display:block;font-weight:600;font-size:.95rem}
+.paint span{color:var(--muted);font-size:.84rem}
+.paint .num{font-size:.82rem;text-align:right}
+dl.items{margin:0;display:grid;grid-template-columns:minmax(84px,auto) minmax(0,1fr);border-top:1px solid var(--line)}
+dl.items dt,dl.items dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+dl.items dt{color:var(--muted);padding-right:14px}
+.small{font-size:.82rem;color:var(--muted)}
+
+/* drawing + works */
+.sheet-band{padding-block:44px;border-top:1px solid var(--line);background:var(--sheet)}
+.sec-head{display:grid;gap:6px;margin-bottom:22px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.sec-head p{color:var(--muted);max-width:64ch}
+.planwrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:860px){.planwrap{grid-template-columns:1fr}}
+svg.plan{width:100%;height:auto;display:block;max-width:620px}
+svg.plan text{font-family:var(--f-mono);font-size:8px;fill:var(--ink)}
+svg.plan .m{fill:var(--muted)}
+svg.plan .r{fill:var(--mark)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.8rem;color:var(--muted);margin-top:10px}
+.key i{display:inline-block;width:18px;height:10px;margin-right:6px;vertical-align:-1px;border-radius:2px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-weight:500;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+td.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;padding-right:0}
+th.n{text-align:right;padding-right:0}
+.tscroll{overflow-x:auto}
+.works{display:grid;gap:0;counter-reset:w;margin:0;padding:0;list-style:none}
+.works li{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.works li::before{counter-increment:w;content:counter(w,decimal-leading-zero);font-family:var(--f-mono);font-size:.8rem;color:var(--muted);padding-top:3px}
+.works b{display:block;font-weight:600}
+.works p{color:var(--muted);font-size:.92rem;grid-column:2}
+.tag{display:inline-block;font-family:var(--f-mono);font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:.05rem .5rem;margin-left:6px;vertical-align:2px;color:var(--muted)}
+.tag.c{color:var(--mark);border-color:var(--mark)}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* how it was made */
+.made{padding-block:44px 64px;border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}}
+.step{display:grid;gap:6px;align-content:start;border-top:2px solid var(--ink);padding-top:12px}
+.step .eyebrow{color:var(--ink)}
+.step p{color:var(--muted);font-size:.9rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tools span{font-size:.84rem;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--sheet)}
+footer{padding-block:20px 36px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:94vh}
+dialog::backdrop{background:rgba(8,10,9,.9)}
+dialog img{max-width:100%;max-height:86vh;display:block;margin:0 auto;border-radius:4px}
+dialog p{color:#e9ece8;text-align:center;font-size:.86rem;margin-top:8px}
+dialog .bar{display:flex;justify-content:center;gap:8px;margin-top:8px}
+dialog .bar button{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;padding:.4rem .9rem;cursor:pointer}
+</style>
+</head>
+<body>
+
+
+<div class="band"><div class="inner hero">
+  <div class="eyebrow">Home office · first-floor bedroom · UK 1980s semi</div>
+  <h1>Home office design pack <em>five looks, one room</em></h1>
+  <p class="lede">Five complete designs for the same small room, each shown from four positions. Every image starts from a photo of the real room and a to-scale 3D model, so the layout, window and radiator are true to the space. Pick a look to see its paints, finishes and furniture. The drawing and the list of works are the same for every look.</p>
+  <div class="facts"><span><b>310 × 320</b> cm floor</span><span><b>233</b> cm ceiling</span><span><b>9.9</b> m²</span><span>North-facing window <b>150 × 130</b></span><span>Door <b>77 × 196</b></span></div>
+  <div class="picker" id="picker" role="group" aria-label="Choose a look"></div>
+</div></div>
+
+<div class="band"><div class="inner look" id="look" aria-live="polite"></div></div>
+
+<div class="band sheet-band" id="plan"><div class="inner">
+  <div class="sec-head"><div class="eyebrow">For the contractor</div><h2>Plan and room data</h2>
+    <p>To scale in centimetres, with the wardrobes, chest of drawers and laminate removed. The furniture layout is the same in all five looks.</p></div>
+  <div class="planwrap">
+    <div>
+<svg class="plan" viewBox="-70 -78 450 460" role="img" aria-label="Floor plan of the 310 by 320 centimetre room with furniture positions">
+  <defs><marker id="tk" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="2" y1="8" x2="8" y2="2" stroke="currentColor" stroke-width="1.5"/></marker></defs>
+  <rect x="0" y="0" width="310" height="320" fill="var(--fill)"/>
+  <!-- rug -->
+  <rect x="62" y="90" width="160" height="190" fill="none" stroke="var(--muted)" stroke-width=".8" stroke-dasharray="4 3"/>
+  <text x="142" y="276" text-anchor="middle" class="m">rug 160 × 190 (where used)</text>
+  <!-- walls -->
+  <g fill="var(--ink)">
+    <rect x="-10" y="-10" width="118" height="10"/><rect x="258" y="-10" width="62" height="10"/>
+    <rect x="310" y="-10" width="10" height="340"/><rect x="-10" y="320" width="330" height="10"/>
+    <rect x="-10" y="-10" width="10" height="245"/><rect x="-10" y="312" width="10" height="18"/>
+  </g>
+  <!-- window + radiator -->
+  <rect x="108" y="-10" width="150" height="10" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1"/>
+  <line x1="108" y1="-5" x2="258" y2="-5" stroke="var(--ink)" stroke-width="1"/>
+  <rect x="128" y="2" width="110" height="8" fill="var(--sheet)" stroke="var(--mark)" stroke-width="1.2"/>
+  <text x="183" y="20" text-anchor="middle" class="r">radiator stays</text>
+  <!-- door -->
+  <rect x="-10" y="235" width="10" height="77" fill="var(--sheet)"/>
+  <line x1="0" y1="312" x2="77" y2="312" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M 77 312 A 77 77 0 0 0 0 235" fill="none" stroke="var(--ink)" stroke-width=".8" stroke-dasharray="3 2"/>
+  <text x="22" y="298">door</text>
+  <!-- desk + chair -->
+  <rect x="0" y="60" width="70" height="160" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1.2"/>
+  <text x="35" y="132" text-anchor="middle">desk</text><text x="35" y="142" text-anchor="middle" class="m">160 × 70</text>
+  <circle cx="98" cy="140" r="22" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1"/>
+  <text x="98" y="143" text-anchor="middle">chair</text>
+  <rect x="1" y="153" width="6" height="14" fill="var(--sheet)" stroke="var(--mark)" stroke-width="1.2"/>
+  <text x="-14" y="163" text-anchor="end" class="r">socket</text>
+  <circle cx="5" cy="226" r="3.2" fill="var(--sheet)" stroke="var(--mark)" stroke-width="1.2"/>
+  <text x="-14" y="229" text-anchor="end" class="r">switch</text>
+  <!-- sofa + shelves -->
+  <rect x="228" y="110" width="80" height="160" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1.2"/>
+  <rect x="228" y="110" width="80" height="16" fill="none" stroke="var(--ink)" stroke-width=".6"/><rect x="228" y="254" width="80" height="16" fill="none" stroke="var(--ink)" stroke-width=".6"/>
+  <text x="268" y="186" text-anchor="middle">sofa</text><text x="268" y="196" text-anchor="middle" class="m">160 × 80</text>
+  <line x1="303" y1="122" x2="303" y2="258" stroke="var(--mark)" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="330" y="190" text-anchor="middle" class="r" transform="rotate(90 330 190)">2 shelves above sofa</text>
+  <!-- reading corner -->
+  <circle cx="290" cy="30" r="13" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1"/><text x="290" y="33" text-anchor="middle" class="m">lamp</text>
+  <circle cx="258" cy="45" r="15" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1"/><text x="258" y="48" text-anchor="middle" class="m">plant</text>
+  <!-- bookcase -->
+  <rect x="110" y="290" width="90" height="30" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1.2"/>
+  <text x="155" y="308" text-anchor="middle">bookcase 90 × 30</text>
+  <!-- pendant -->
+  <circle cx="155" cy="160" r="6" fill="none" stroke="var(--mark)" stroke-width="1.2"/>
+  <line x1="149" y1="160" x2="161" y2="160" stroke="var(--mark)"/><line x1="155" y1="154" x2="155" y2="166" stroke="var(--mark)"/>
+  <text x="165" y="163" class="r">pendant</text>
+  <!-- dims -->
+  <g color="var(--muted)" stroke="var(--muted)" stroke-width=".8">
+    <line x1="0" y1="-46" x2="310" y2="-46" marker-start="url(#tk)" marker-end="url(#tk)"/>
+    <line x1="0" y1="-52" x2="0" y2="-14"/><line x1="310" y1="-52" x2="310" y2="-14"/>
+    <line x1="108" y1="-30" x2="108" y2="-14"/><line x1="258" y1="-30" x2="258" y2="-14"/>
+    <line x1="0" y1="-25" x2="310" y2="-25" marker-start="url(#tk)" marker-end="url(#tk)"/>
+    <line x1="-48" y1="0" x2="-48" y2="320" marker-start="url(#tk)" marker-end="url(#tk)"/>
+    <line x1="-54" y1="0" x2="-14" y2="0"/><line x1="-54" y1="320" x2="-14" y2="320"/>
+  </g>
+  <text x="155" y="-51" text-anchor="middle" font-size="9.5">310</text>
+  <text x="54" y="-29" text-anchor="middle">108</text>
+  <text x="183" y="-29" text-anchor="middle">window 150</text>
+  <text x="284" y="-29" text-anchor="middle">52</text>
+  <text x="-53" y="160" text-anchor="middle" font-size="9.5" transform="rotate(-90 -53 160)">320</text>
+  <text x="155" y="-64" text-anchor="middle" class="m">N · window wall</text>
+  <text x="155" y="348" text-anchor="middle" class="m">S · door wall (landing)</text>
+  <text x="-30" y="100" text-anchor="middle" class="m" transform="rotate(-90 -30 100)">W · desk wall</text>
+  <text x="352" y="70" text-anchor="middle" class="m" transform="rotate(90 352 70)">E · sofa wall</text>
+</svg>
+      <div class="key"><span><i style="background:var(--mark)"></i>Existing services and fixed points</span><span><i style="border:1px dashed var(--muted)"></i>Rug, where the look has one</span></div>
+    </div>
+    <div class="tscroll">
+      <table>
+        <thead><tr><th>Measurement</th><th class="n">Value</th></tr></thead>
+        <tbody>
+          <tr><td>Floor, wall to wall</td><td class="n">310 × 320 cm</td></tr>
+          <tr><td>Ceiling height</td><td class="n">233 cm</td></tr>
+          <tr><td>Floor and ceiling area</td><td class="n">9.9 m²</td></tr>
+          <tr><td>Wall area before openings</td><td class="n">29.4 m²</td></tr>
+          <tr><td>Wall area to paint, less window and door</td><td class="n">≈ 25.9 m²</td></tr>
+          <tr><td>East (sofa) wall, for accent colours</td><td class="n">≈ 7.5 m²</td></tr>
+          <tr><td>Skirting run, less door</td><td class="n">≈ 11.8 m</td></tr>
+          <tr><td>Window, uPVC casement, faces north</td><td class="n">150 × 130 cm</td></tr>
+          <tr><td>Window to desk wall / sofa wall</td><td class="n">108 / ≈ 52 cm</td></tr>
+          <tr><td>Door to landing</td><td class="n">77 × 196 cm</td></tr>
+          <tr><td>Desk, over the socket, 20 cm towards window</td><td class="n">160 × 70 cm</td></tr>
+          <tr><td>Sofa, centred on east wall</td><td class="n">160 × 80 cm</td></tr>
+          <tr><td>Low bookcase on door wall</td><td class="n">90 × 30 × 80 cm</td></tr>
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:10px">Areas are worked out from the measurements above. Please check on site before ordering, especially the window gap to the east wall and the sill height (about 90 cm).</p>
+    </div>
+  </div>
+</div></div>
+
+<div class="band sheet-band" id="works" style="background:var(--paper)"><div class="inner">
+  <div class="sec-head"><div class="eyebrow">For the contractor</div><h2>Works</h2>
+    <p>The same strip-out and preparation for every look. Paint and flooring change with the look chosen. Items marked “to confirm” need a decision or a check on site.</p></div>
+  <div class="cols2">
+    <ol class="works">
+      <li><div><b>Remove the built-in wardrobes on the east wall</b></div><p>Make good the wall, ceiling line and skirting behind them. The sofa and shelves go on this wall, so it needs a clean, flat finish.</p></li>
+      <li><div><b>Remove the chest of drawers and lift the laminate</b></div><p>Lift laminate and underlay, check the subfloor and level it ready for wood or carpet.</p></li>
+      <li><div><b>Electrics at the desk</b> <span class="tag c">to confirm</span></div><p>The existing twin socket on the west wall stays. Option to add a second double socket with USB, and a cable route behind the desk.</p></li>
+      <li><div><b>Power for shelf lights</b> <span class="tag c">to confirm</span></div><p>Harbour Blue and Stone &amp; Slate have LED strips under the shelves on the east wall. Either a plug-in driver, or a switched fused spur with a hidden cable run.</p></li>
+      <li><div><b>Radiator and window stay</b></div><p>The panel radiator is new and stays where it is. Protect it during works. The uPVC window stays, ready for a blind or Roman blind.</p></li>
+      <li><div><b>Decorate</b></div><p>Fill and sand, mist coat on any new plaster, then two coats on walls and ceiling. Woodwork in eggshell. Colours are in the schedule for the chosen look.</p></li>
+      <li><div><b>Fit the floor</b></div><p>About 9.9 m², so order about 11 m² with waste. Wood or carpet depending on the look.</p></li>
+      <li><div><b>Fit shelves and blind</b></div><p>Two floating shelves, about 130–140 cm long, above the sofa on the east wall, with concealed fixings into masonry. Blind or Roman blind inside the window reveal.</p></li>
+    </ol>
+    <div>
+      <h3 class="eyebrow" style="margin-bottom:10px">Paint and floor by look</h3>
+      <div class="tscroll"><table id="qty"><thead><tr><th>Look</th><th>Walls</th><th>Ceiling and woodwork</th><th>Floor</th></tr></thead><tbody></tbody></table></div>
+      <p class="small" style="margin-top:10px">All paints are Farrow &amp; Ball. The on-screen swatches are approximate, so please test samples on the wall. North light makes every colour look cooler.</p>
+    </div>
+  </div>
+</div></div>
+
+<div class="band made" id="made"><div class="inner">
+  <div class="sec-head"><div class="eyebrow">How these images were made</div><h2>Designed with AI, grounded in the real room</h2>
+    <p>The method keeps the paint and every piece of furniture identical across all four views, which single AI images usually can’t do.</p></div>
+  <div class="steps">
+    <div class="step"><span class="eyebrow">Photos</span><h3>The real room</h3><p>Phone photos of the empty room from four positions set the true walls, window, radiator and camera angle.</p></div>
+    <div class="step"><span class="eyebrow">3D model</span><h3>Measured layout</h3><p>A to-scale 3D model, built from the measurements, fixes where each piece of furniture sits in every view.</p></div>
+    <div class="step"><span class="eyebrow">Master view</span><h3>One approved image</h3><p>A written spec for each look produces three doorway candidates. The best becomes the master.</p></div>
+    <div class="step"><span class="eyebrow">Coordinated set</span><h3>Three more views</h3><p>Each wall is made from its photo, its 3D view and the master, so colours and items match. Any drift is fixed with a small targeted edit.</p></div>
+  </div>
+  <div class="tools"><span>Claude: planning, prompts and this page</span><span>Google Nano Banana Pro: Sage &amp; Oak, Harbour Blue</span><span>OpenAI GPT Image 2.6: Japandi Calm, Lagoon, Stone &amp; Slate</span><span>World Labs Atlas: 3D walk-through tests</span></div>
+</div></div>
+
+<div class="band"><footer class="inner">December 2026. Images are design visualisations, not photographs of finished work. Product details are a guide to the look rather than a shopping list.</footer></div>
+
+<dialog id="dlg" aria-label="Larger view"><img id="dlgImg" alt=""><p id="dlgCap"></p><div class="bar"><button id="prev" type="button">Previous</button><button id="dlgClose" type="button">Close</button><a id="dlgFull" href="#" target="_blank" rel="noopener" style="background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:.4rem .9rem;text-decoration:none">Full size</a><button id="next" type="button">Next</button></div></dialog>
+
+<script>
+const VIEWS=[["1-doorway","From the doorway"],["2-desk-wall","Desk wall"],["3-window-wall","Window wall"],["4-door-wall","Door wall"]];
+const LOOKS={
+ sage:{name:"Sage & Oak",hex:"#b4bcab",tool:"Nano Banana Pro",short:"Soft grey-green, pale oak, textured neutrals",
+  blurb:"Light, natural and quiet. Soft grey-green walls with pale oak and textured neutrals. The lightest and most open of the five.",
+  paints:[["Mizzle No. 266","All walls","#b4bcab","25.9 m²"],["Wimborne White No. 239","Ceiling and cornice","#f0ece1","9.9 m²"],["Shaded White No. 201","Skirting, door, window frame","#d9d5c8","eggshell"]],
+  floor:"Wide-plank engineered oak, pale natural matt, with a cream wool-and-jute flatweave rug",
+  items:[["Desk","Electric sit-stand, pale oak top, white frame"],["Chair","Light grey mesh ergonomic"],["Sofa","Oatmeal bouclé two-seater, slim oak legs, oatmeal and olive cushions"],["Shelves","Two pale oak floating shelves"],["Window","Natural flax linen Roman blind"],["Lighting","White paper lantern pendant, oak tripod floor lamp, white dome desk lamp"],["Corner","Olive tree in terracotta"],["Door wall","Pale oak bookcase, sand and terracotta abstract print"]]},
+ harbour:{name:"Harbour Blue",hex:"#2c3e58",tool:"Nano Banana Pro",short:"Pale blue-grey with a navy backdrop wall",
+  blurb:"Crisp and coastal, made for video calls. Pale blue-grey walls with one deep navy backdrop wall, walnut, brass and soft carpet.",
+  paints:[["Skylight No. 205","Desk, window and door walls","#c3cdd2","18.5 m²"],["Hague Blue No. 30","East wall behind the sofa","#2c3e58","7.5 m²"],["Wimborne White No. 239","Ceiling and all woodwork","#f0ece1","9.9 m²"]],
+  floor:"Wall-to-wall soft grey-blue wool loop-pile carpet, no rug",
+  items:[["Desk","Electric sit-stand, walnut veneer top, black frame, monitor light bar"],["Chair","Navy fabric ergonomic, black frame"],["Sofa","Stone washed-linen two-seater, cream and navy cushions, striped throw"],["Shelves","Two walnut floating shelves with warm LED strips"],["Window","White wooden Venetian blind"],["Lighting","Opal glass globe on brass rod, brass floor lamp, brass anglepoise"],["Corner","Kentia palm in a seagrass basket"],["Door wall","Walnut bookcase, black-and-white coastal photograph"]]},
+ japandi:{name:"Japandi Calm",hex:"#c9c7c0",tool:"GPT Image 2.6",short:"Pale cool grey, white oak, charcoal, paper light",
+  blurb:"Minimal and still. Pale cool grey walls, very pale oak and charcoal accents, with soft rice-paper light.",
+  paints:[["Ammonite No. 274","All walls","#c9c7c0","25.9 m²"],["Strong White No. 2001","Ceiling, cornice and all woodwork","#eeece6","9.9 m²"]],
+  floor:"Wide-plank white-oiled oak, very pale and matt, with an undyed wool rug with a charcoal border",
+  items:[["Desk","Electric sit-stand, solid pale oak top, matt black frame"],["Chair","Charcoal knit ergonomic, black frame"],["Sofa","Low warm-white linen two-seater on an oak frame, charcoal and stone cushions"],["Shelves","Two slim pale oak floating shelves"],["Window","Plain white linen Roman blind"],["Lighting","Round rice-paper and oak pendant, rice-paper column floor lamp, black ceramic desk lamp"],["Corner","Rubber plant in a charcoal pot"],["Door wall","Oak bookcase with slatted doors, bonsai, ink-wash painting"]]},
+ lagoon:{name:"Lagoon",hex:"#b5cfc6",tool:"GPT Image 2.6",short:"Soft pale aqua, limed oak, rattan and white",
+  blurb:"Airy and quietly coastal. Soft pale aqua walls with limed oak, rattan and crisp white.",
+  paints:[["Teresa's Green No. 236","All walls","#b5cfc6","25.9 m²"],["All White No. 2005","Ceiling, cornice and all woodwork","#f4f3ee","9.9 m²"]],
+  floor:"Wide-plank limed white oak, pale and matt, with a seagrass rug with a cream border",
+  items:[["Desk","Electric sit-stand, limed oak top, white frame, white monitors"],["Chair","Pale grey fabric ergonomic, white frame"],["Sofa","White cotton slipcover two-seater with rattan arms, aqua and sand cushions"],["Shelves","Two white floating shelves"],["Window","White wooden Venetian blind"],["Lighting","Woven rattan dome pendant, rattan arc floor lamp, rattan-shade desk lamp"],["Corner","Bird of paradise in a woven basket"],["Door wall","Limed oak bookcase, aqua and sand seascape print"]]},
+ slate:{name:"Stone & Slate",hex:"#8f9190",tool:"GPT Image 2.6",short:"Light grey with a mid-grey backdrop wall",
+  blurb:"Calm and tailored. Light cool grey walls with one mid-grey backdrop wall, pale ash and a charcoal carpet.",
+  paints:[["Pavilion Gray No. 242","Desk, window and door walls","#c6c6c0","18.5 m²"],["Lamp Room Gray No. 88","East wall behind the sofa","#8f9190","7.5 m²"],["Strong White No. 2001","Ceiling and all woodwork","#eeece6","9.9 m²"]],
+  floor:"Wall-to-wall charcoal-grey wool twist carpet, no rug",
+  items:[["Desk","Electric sit-stand, pale ash top, white frame, monitor light bar"],["Chair","Light grey fabric ergonomic, white frame"],["Sofa","Pale oatmeal wool two-seater, ash legs, charcoal and dusty blue cushions"],["Shelves","Two pale ash floating shelves with warm LED strips"],["Window","Pale grey linen Roman blind"],["Lighting","Matt white ceramic dome pendant, white floor lamp, white anglepoise"],["Corner","Olive tree in a concrete pot"],["Door wall","Ash bookcase, black-and-white landscape photograph"]]},
+};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const picker=$('picker'),look=$('look'),dlg=$('dlg');
+Object.entries(LOOKS).forEach(([k,L])=>{
+  const b=document.createElement('button');b.className='pick';b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed','false');
+  b.innerHTML=`<span class="ph"><img src="img/${k}-1-doorway.jpg" alt="${esc(L.name)} from the doorway"></span><span class="nm"><span class="chip" style="background:${L.hex}"></span>${esc(L.name)}</span><small>${esc(L.short)}</small>`;
+  b.onclick=()=>{try{history.replaceState(null,'','#'+k)}catch(e){} show(k,true)};picker.appendChild(b);
+});
+const qty=document.querySelector('#qty tbody');
+qty.innerHTML=Object.values(LOOKS).map(L=>{const walls=L.paints.filter(p=>/wall/i.test(p[1])&&!/woodwork|Ceiling/.test(p[1]));const wood=L.paints.filter(p=>/Ceiling/.test(p[1])||/woodwork|Skirting/.test(p[1]));
+  return `<tr><td><b>${esc(L.name)}</b></td><td>${walls.map(p=>`${esc(p[0])} <span class="small" style="white-space:nowrap">${esc(p[3])}</span>`).join('<br>')}</td><td>${wood.map(p=>esc(p[0])).join('<br>')}</td><td>${esc(L.floor.split(',')[0])}</td></tr>`}).join('');
+let cur='sage',idx=0;
+function show(k,scroll){
+  cur=k;const L=LOOKS[k];
+  document.querySelectorAll('.pick').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+  const shot=(i)=>`<figure class="shot"><button type="button" data-i="${i}" aria-label="Open ${esc(VIEWS[i][1])} larger"><img loading="lazy" decoding="async" src="img/${k}-${VIEWS[i][0]}.jpg" alt="${esc(L.name)}, ${esc(VIEWS[i][1].toLowerCase())}"></button><figcaption>${esc(VIEWS[i][1])}</figcaption></figure>`;
+  look.innerHTML=`<div class="look-head"><div><div class="eyebrow">Look</div><h2>${esc(L.name)}</h2><p>${esc(L.blurb)}</p></div><span class="by">Images: ${esc(L.tool)}</span></div>
+   <div class="plate">${shot(0)}${shot(1)}${shot(2)}${shot(3)}</div>
+   <div class="sched">
+    <section><h3>Paint</h3>${L.paints.map(p=>`<div class="paint"><div class="sw" style="background:${p[2]}"></div><div><b>${esc(p[0])}</b><span>${esc(p[1])}</span></div><div class="num">${esc(p[3])}</div></div>`).join('')}<p class="small" style="margin-top:8px">Farrow &amp; Ball. Areas are approximate, for one coat.</p></section>
+    <section><h3>Floor</h3><p>${esc(L.floor)}.</p><p class="small" style="margin-top:8px">9.9 m² room, order about 11 m².</p></section>
+    <section><h3>Furniture and finishes</h3><dl class="items">${L.items.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl></section>
+   </div>`;
+  look.querySelectorAll('.shot button').forEach(b=>b.onclick=()=>open(+b.dataset.i));
+  if(scroll)look.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+}
+function open(i){idx=(i+4)%4;const L=LOOKS[cur];{const im=$('dlgImg'),f=`${cur}-${VIEWS[idx][0]}.jpg`;im.src=`img/${f}`;const hi=new Image();hi.onload=()=>{if(im.dataset.f===f)im.src=hi.src};im.dataset.f=f;hi.src=`img/full/${f}`;$('dlgFull').href=`img/full/${f}`;}$('dlgImg').alt=`${L.name}, ${VIEWS[idx][1]}`;$('dlgCap').textContent=`${L.name} · ${VIEWS[idx][1]}`;if(!dlg.open)dlg.showModal();}
+$('prev').onclick=()=>open(idx-1);$('next').onclick=()=>open(idx+1);$('dlgClose').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')open(idx-1);if(e.key==='ArrowRight')open(idx+1);});
+const h=location.hash.slice(1);show(LOOKS[h]?h:'sage',false);
+addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(LOOKS[k])show(k,false)});
+</script>
+
+</body>
+</html>
